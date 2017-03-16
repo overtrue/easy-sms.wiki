@@ -4,6 +4,6 @@ Welcome to the easy-sms wiki!
 
 # Gateways
   
-  - [YunPian](/gateways-yunpian.md)
-  - [Submail](/gateways-submail.md)
+  - [YunPian](/GateWays---YunPian)
+  - [Submail](/GateWays---Submail)
 
