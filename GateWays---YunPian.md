@@ -1,6 +1,6 @@
 https://www.yunpian.com/api2.0/guide.html
 
-## config
+## Usage
 
 ```php
 use Overtrue\EasySms\EasySms;
