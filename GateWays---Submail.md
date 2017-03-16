@@ -2,6 +2,7 @@
 ## Usage
 
 ```php
+
 $config = [
     'gateways' => [
         'submail' => [
